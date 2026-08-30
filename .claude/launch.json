@@ -1,0 +1,14 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "japan",
+      "runtimeExecutable": "sh",
+      "runtimeArgs": [
+        "-c",
+        "cd claude && npm run build && npx --yes netlify-cli dev --dir dist --functions netlify/functions --port 8899 --offline"
+      ],
+      "port": 8899
+    }
+  ]
+}

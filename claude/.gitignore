@@ -1,0 +1,17 @@
+node_modules
+dist
+.env
+.env.local
+*.tsbuildinfo
+.DS_Store
+
+# Local Netlify folder
+.netlify
+
+# Von "netlify dev" angelegt, kein Projektartefakt
+deno.lock
+
+# Zugangsdaten - niemals ins Repo
+.secret*
+*.secret
+secrets.*
