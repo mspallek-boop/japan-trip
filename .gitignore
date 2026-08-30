@@ -1,0 +1,25 @@
+# Abhängigkeiten und Build-Artefakte
+node_modules/
+dist/
+*.tsbuildinfo
+
+# Zugangsdaten — niemals ins Repo.
+# In claude/.env liegt ein Netlify-Auth-Token.
+.env
+.env.*
+!.env.example
+.secret*
+*.secret
+secrets.*
+
+# Netlify-Arbeitsverzeichnis (enthält verknüpfte Site-IDs und Sitzungsdaten)
+.netlify/
+deno.lock
+
+# macOS
+.DS_Store
+
+# Arbeitsstände der Werkzeuge
+codex/tmp/
+codex/output/
+graphify-out/
